@@ -24,7 +24,7 @@ Voice dictation for Linux and Windows, written in Rust. Hold a key, speak, and t
 </a>
 
 <!-- stats:start -->
-`562 downloads` `46 releases` `859 commits` `MIT` Fedora COPR · AUR · apt · Windows installer · or fully local on Linux
+`573 downloads` `46 releases` `859 commits` `MIT` Fedora COPR · AUR · apt · Windows installer · or fully local on Linux
 <!-- stats:end -->
 
 ### Also shipped
